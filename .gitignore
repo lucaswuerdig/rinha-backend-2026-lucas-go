@@ -1,0 +1,7 @@
+.desafio/*
+data/
+.idea/
+*.xml
+/preprocess
+/refstat
+/api
